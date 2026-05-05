@@ -1,0 +1,9 @@
+[workspace]
+resolver = "2"
+members = [
+    "api-gateway",
+    "catalog-service",
+    "auth-service",
+    "user-service",
+    "shared-proto"
+]

@@ -1,0 +1,7 @@
+# Build artifacts
+backend/target/
+frontend/node_modules/
+frontend/dist/
+
+# Makefile PID tracking
+.pids/
